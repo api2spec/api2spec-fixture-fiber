@@ -1,2 +1,5 @@
 api2spec-fixture-fiber
 *.exe
+
+# Claude Code
+.claude/

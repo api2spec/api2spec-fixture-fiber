@@ -48,7 +48,7 @@ func main() {
 	posts.Post("/", createPost)
 	posts.Get("/:id", getPost)
 
-	app.Listen(":8080")
+	app.Listen(":3000")
 }
 
 func health(c *fiber.Ctx) error {
